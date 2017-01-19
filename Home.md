@@ -11,7 +11,7 @@ The EDF Viewer was developed by a collaboration between Case Western Reserve Uni
     * [Navigating EDF files in Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Navigating-EDF-files-in-Sleep-Portal-Viewer)
     * [Editing Display Montages in Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Editing-Display-Montages-in-Sleep-Portal-Viewer)
     * [Filter Settings & Sensitivity](https://github.com/nsrr/edf-viewer/wiki/Filter-Settings-&-Sensitivity)
-- [03 - Alternative EDF Viewers](:pages_path:/alternative-edf-viewers.md)
+- [Alternative EDF Viewers](https://github.com/nsrr/edf-viewer/wiki/Alternative-EDF-Viewers)
 
 **Need EDFs?**
 The Sleep Portal Viewer can open files provided by NSRR datasets, specifically, take a look at the [SHHS File Downloads](https://sleepdata.org/datasets/shhs/files)!
