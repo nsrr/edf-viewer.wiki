@@ -1,0 +1,22 @@
+#### Install from compiled version:
+1. Make sure you have installed the prerequisite [8.5 Matlab Compile Runtime](https://github.com/nsrr/edf-viewer/wiki/Requirements).
+2. Download the compiled application from: [https://github.com/nsrr/edf-viewer](https://github.com/nsrr/edf-viewer)
+3. Unzip the file and place `SleepPortalViewer.exe` in the desired folder.
+
+#### Install from source code:
+1. Go to [https://github.com/nsrr/edf-viewer](https://github.com/nsrr/edf-viewer)
+2. Download the project and unzip the file
+3. Use Matlab to open `EDF_View.m` and run.
+
+## Getting Started
+The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer to its fullest potential, a new user may follow these steps:
+
+* [Loading .edf files with Sleep Portal Viewer](:pages_path:/2-1-loading-files.md)
+* [Navigating .edf files in Sleep Portal Viewer](:pages_path:/2-2-navigating-edf-viewer.md)
+* [Editing Display Montages in Sleep Portal Viewer](:pages_path:/2-3-editing-montages.md)
+* [Filter Settings & Sensitivity](:pages_path:/2-4-filter-settings-sensitivity.md)
+
+**EDF Viewer**
+![](https://sleepdata.org/image/Bn5LMe)
+
+[Next Step: Loading Files &raquo;](2-1-loading-files.md)
