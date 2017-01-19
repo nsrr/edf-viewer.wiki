@@ -15,4 +15,4 @@
 
 **XML Annotations** The Sleep Portal Viewer currently only opens up Sleep Annotation Format in XML based on the NSRR Canonical Data Dictionary, provided by datasets, specifically, take a look at the [SHHS Annotation File Downloads](https://sleepdata.org/datasets/shhs/files/annotations-events-nsrr)!
 
-[Next Step: Navigating Files &raquo;](2-2-navigating-edf-viewer.md)
+[Next Step: Navigating Files &raquo;](https://github.com/nsrr/edf-viewer/wiki/Navigating-EDF-files-in-Sleep-Portal-Viewer)
