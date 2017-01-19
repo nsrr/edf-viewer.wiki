@@ -11,8 +11,8 @@
 ## Getting Started
 The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer to its fullest potential, a new user may follow these steps:
 
-* [Loading .edf files with Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Loading-EDF-files-with-Sleep-Portal-Viewer)
-* [Navigating .edf files in Sleep Portal Viewer](:pages_path:/2-2-navigating-edf-viewer.md)
+* [Loading EDF files with Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Loading-EDF-files-with-Sleep-Portal-Viewer)
+* [Navigating EDF files in Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Navigating-EDF-files-in-Sleep-Portal-Viewer)
 * [Editing Display Montages in Sleep Portal Viewer](:pages_path:/2-3-editing-montages.md)
 * [Filter Settings & Sensitivity](:pages_path:/2-4-filter-settings-sensitivity.md)
 
