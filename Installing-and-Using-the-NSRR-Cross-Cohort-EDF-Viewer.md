@@ -13,7 +13,7 @@ The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer
 
 * [Loading EDF files with Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Loading-EDF-files-with-Sleep-Portal-Viewer)
 * [Navigating EDF files in Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Navigating-EDF-files-in-Sleep-Portal-Viewer)
-* [Editing Display Montages in Sleep Portal Viewer](:pages_path:/2-3-editing-montages.md)
+* [Editing Display Montages in Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Editing-Display-Montages-in-Sleep-Portal-Viewer)
 * [Filter Settings & Sensitivity](:pages_path:/2-4-filter-settings-sensitivity.md)
 
 **EDF Viewer**
