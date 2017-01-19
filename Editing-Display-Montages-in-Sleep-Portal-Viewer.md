@@ -12,4 +12,4 @@ To create a new montage:
 3. Once your montage is complete it can be saved or reloaded using the buttons below.
 
 
-[Next Step: Filter Settings & Sensitivity &raquo;](2-4-filter-settings-sensitivity.md)
+[Next Step: Filter Settings & Sensitivity &raquo;](https://github.com/nsrr/edf-viewer/wiki/Filter-Settings-&-Sensitivity)
