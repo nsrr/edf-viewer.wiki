@@ -33,4 +33,4 @@
 7. Use `Ctrl` + `arrow keys` to scale all channels simultaneously.
 8. The Auto button(D) attempts to scale all displayed channels to fit in the Channel Data pane.
 
-[Next Step: Editing Montages &raquo;](2-3-editing-montages.md)
+[Next Step: Editing Montages &raquo;](https://github.com/nsrr/edf-viewer/wiki/Editing-Display-Montages-in-Sleep-Portal-Viewer)
