@@ -4,4 +4,4 @@ The Filter Settings & Sensitivity menu allows you to further change how the raw 
 
 ![](https://sleepdata.org/image/peoK4e)
 
-[Next Step: EDF Viewer Change Log &raquo;](CHANGELOG.md)
+[Next Step: EDF Viewer Change Log &raquo;](https://github.com/nsrr/edf-viewer/releases)
