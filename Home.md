@@ -1,0 +1,20 @@
+## NSRR Cross Cohort EDF Viewer
+
+The EDF Viewer was developed by a collaboration between Case Western Reserve University and Brigham and Women's Hospital to extend the original Physio-MIMI viewer as an open source MATLAB EDF viewer. The viewer enables the user to open an EDF file and a corresponding sleep annotation file, which contains sleep scoring information. The user can select the signals to view and a myriad of ways are provided to scroll through the signals including: scrolling, clicking on the Hypnogram, and clicking on a specific annotation.
+
+## Tutorials and Instructions
+
+- [00 - Requirements](:pages_path:/00-requirements.md)
+- [01 - Installing and Using the EDF Viewer](:pages_path:/01-installation.md)
+- [02 - Using the EDF Viewer](:pages_path:/2-1-loading-files.md)
+    * [Loading .edf files with Sleep Portal Viewer](:pages_path:/2-1-loading-files.md)
+    * [Navigating .edf files in Sleep Portal Viewer](:pages_path:/2-2-navigating-edf-viewer.md)
+    * [Editing Display Montages in Sleep Portal Viewer](:pages_path:/2-3-editing-montages.md)
+    * [Filter Settings & Sensitivity](:pages_path:/2-4-filter-settings-sensitivity.md)
+- [03 - Alternative EDF Viewers](:pages_path:/alternative-edf-viewers.md)
+
+**Need EDFs?**
+The Sleep Portal Viewer can open files provided by NSRR datasets, specifically, take a look at the [SHHS File Downloads](https://sleepdata.org/datasets/shhs/files)!
+
+**EDF Viewer Screenshot**
+![](https://sleepdata.org/image/Bn5LMe)
