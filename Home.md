@@ -6,8 +6,8 @@ The EDF Viewer was developed by a collaboration between Case Western Reserve Uni
 
 - [Requirements](https://github.com/nsrr/edf-viewer/wiki/Requirements)
 - [Installing and Using the EDF Viewer](https://github.com/nsrr/edf-viewer/wiki/Installing-and-Using-the-NSRR-Cross-Cohort-EDF-Viewer)
-- [02 - Using the EDF Viewer](:pages_path:/2-1-loading-files.md)
-    * [Loading .edf files with Sleep Portal Viewer](:pages_path:/2-1-loading-files.md)
+- [Using the EDF Viewer](https://github.com/nsrr/edf-viewer/wiki/Loading-EDF-files-with-Sleep-Portal-Viewer)
+    * [Loading EDF files with Sleep Portal Viewer](https://github.com/nsrr/edf-viewer/wiki/Loading-EDF-files-with-Sleep-Portal-Viewer)
     * [Navigating .edf files in Sleep Portal Viewer](:pages_path:/2-2-navigating-edf-viewer.md)
     * [Editing Display Montages in Sleep Portal Viewer](:pages_path:/2-3-editing-montages.md)
     * [Filter Settings & Sensitivity](:pages_path:/2-4-filter-settings-sensitivity.md)
