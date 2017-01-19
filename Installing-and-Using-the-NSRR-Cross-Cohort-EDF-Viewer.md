@@ -19,4 +19,4 @@ The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer
 **EDF Viewer**
 ![](https://sleepdata.org/image/Bn5LMe)
 
-[Next Step: Loading Files &raquo;](2-1-loading-files.md)
+[Next Step: Loading Files &raquo;](https://github.com/nsrr/edf-viewer/wiki/Loading-EDF-files-with-Sleep-Portal-Viewer)
