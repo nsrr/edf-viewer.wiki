@@ -4,7 +4,7 @@ The EDF Viewer was developed by a collaboration between Case Western Reserve Uni
 
 ## Tutorials and Instructions
 
-- [00 - Requirements](:pages_path:/00-requirements.md)
+- [00 - Requirements](https://github.com/nsrr/edf-viewer/wiki/Requirements)
 - [01 - Installing and Using the EDF Viewer](:pages_path:/01-installation.md)
 - [02 - Using the EDF Viewer](:pages_path:/2-1-loading-files.md)
     * [Loading .edf files with Sleep Portal Viewer](:pages_path:/2-1-loading-files.md)
