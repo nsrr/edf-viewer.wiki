@@ -26,7 +26,7 @@ Loading EDF files with Sleep Portal Viewer
 4.	Any annotated events will display in the Events pane on the right of the window and tag on corresponding signal channel.
 5.	The Sleep Event Category List Box let you choose event category. When a category is selected in the list box, the Sleep Event List Box will show events of that type. When an event is selected, hover cursor on that event, the Canonical Data Dictionary term will show as a tooltip.  The selected event will be highlighted in green color.
 
-
+![](Untitled)
 
 
 
