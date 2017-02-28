@@ -27,7 +27,7 @@ Loading EDF files with Sleep Portal Viewer
 5.	The Sleep Event Category List Box let you choose event category. When a category is selected in the list box, the Sleep Event List Box will show events of that type. When an event is selected, hover cursor on that event, the Canonical Data Dictionary term will show as a tooltip.  The selected event will be highlighted in green color.
 
 
-
+![](C:\Users\sm88\Pictures)
 
 
 
