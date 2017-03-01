@@ -9,17 +9,20 @@ In order to run the executable form of the EDF Viewer, MATLAB Compiler Runtime (
 
 **Installing and Using the NSRR Cross Cohort EDF Viewer**  
 
-**Install from compiled version:**
+**Install from compiled version:**  
+
 1.	Make sure you have installed the prerequisite 8.5 Matlab Compile Runtime.
 2.	Download the compiled application from: https://github.com/nsrr/edf-viewer
 3.	Unzip the file and place EDF_View.exe in the desired folder.  
 
-**Install from source code:**
+**Install from source code:**  
+
 1.	Go to https://github.com/nsrr/edf-viewer
 2.	Download the project and unzip the file
 3.	Select EDF_View.exe to use the program  
 
-**Getting Started**
+**Getting Started**  
+
 The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer to its fullest potential, a new user may follow these steps:
 •	Loading EDF files with Sleep Portal Viewer
 •	Navigating EDF files in Sleep Portal Viewer
