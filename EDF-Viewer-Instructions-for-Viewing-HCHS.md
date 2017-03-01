@@ -69,11 +69,11 @@ The software used for HCHS created many annotations most of which were computer 
 **Signal Control Panel**
 ![](https://sleepdata.org/image/dbZx8n)
  
-1.	You can navigate to any point in the recording by: 
-o  Using the arrow keys to scroll to the next or previous epoch.
-o  Clicking the arrow buttons (B)
-o  Clicking on an event in the Sleep Event Display Event List box or the Current Time Window Annotations List box to jump to its corresponding epoch.
-o  Using the scroll bar at the bottom of the Channel Data pane.
+1.	You can navigate to any point in the recording by:   
+o  Using the arrow keys to scroll to the next or previous epoch.  
+o  Clicking the arrow buttons (B)  
+o  Clicking on an event in the Sleep Event Display Event List box or the Current Time Window Annotations List box to jump to its corresponding epoch.  
+o  Using the scroll bar at the bottom of the Channel Data pane.  
 
 2.	The display (A) on the left side of the signal control buttons shows current signal information when clicked on the Channel Data panel.
 
