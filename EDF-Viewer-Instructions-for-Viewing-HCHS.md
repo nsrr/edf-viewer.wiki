@@ -23,11 +23,11 @@ In order to run the executable form of the EDF Viewer, MATLAB Compiler Runtime (
 
 **Getting Started**  
 
-The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer to its fullest potential, a new user may follow these steps:
-•	Loading EDF files with Sleep Portal Viewer
-•	Navigating EDF files in Sleep Portal Viewer
-•	Editing Sleep Montages in Sleep Portal Viewer
-•	Filter Settings and Sensitivity
+The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer to its fullest potential, a new user may follow these steps:  
+•	Loading EDF files with Sleep Portal Viewer  
+•	Navigating EDF files in Sleep Portal Viewer  
+•	Editing Sleep Montages in Sleep Portal Viewer  
+•	Filter Settings and Sensitivity  
 
 **Loading EDF files with Sleep Portal Viewer**
 
