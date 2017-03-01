@@ -80,12 +80,6 @@ o  Using the scroll bar at the bottom of the Channel Data pane.
  
 ![](https://sleepdata.org/image/EbM6de)
 
-
-
-
-
-
-
 4.	Use the Maximize Signal Axis radio button(C) to toggle the display of the Events pane and increase the viewable size of the Channel Data pane.
 
 **Normal View & Maximized Signal View**
