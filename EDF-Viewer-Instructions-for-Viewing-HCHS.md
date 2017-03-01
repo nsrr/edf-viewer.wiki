@@ -2,16 +2,23 @@
 
 For annotations to display properly in the EDF Viewer MATLAB R2015a or newer must be used.
 In order to run the executable form of the EDF Viewer, MATLAB Compiler Runtime (MCR) **version 8.5** is required.
-**Download** - The MCR is available at http://www.mathworks.com/products/compiler/mcr/ and is approximately 500 Mb. **Install** - The installation takes around 30 to 45 minutes.
-**Installing and Using the NSRR Cross Cohort EDF Viewer**
+
+**Download** - The MCR is available at http://www.mathworks.com/products/compiler/mcr/ and is approximately 500 Mb
+
+**Install** - The installation takes around 30 to 45 minutes.
+
+**Installing and Using the NSRR Cross Cohort EDF Viewer**  
+
 **Install from compiled version:**
 1.	Make sure you have installed the prerequisite 8.5 Matlab Compile Runtime.
 2.	Download the compiled application from: https://github.com/nsrr/edf-viewer
-3.	Unzip the file and place EDF_View.exe in the desired folder.
+3.	Unzip the file and place EDF_View.exe in the desired folder.  
+
 **Install from source code:**
 1.	Go to https://github.com/nsrr/edf-viewer
 2.	Download the project and unzip the file
-3.	Select EDF_View.exe to use the program
+3.	Select EDF_View.exe to use the program  
+
 **Getting Started**
 The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer to its fullest potential, a new user may follow these steps:
 •	Loading EDF files with Sleep Portal Viewer
