@@ -83,7 +83,7 @@ o  Using the scroll bar at the bottom of the Channel Data pane.
 4.	Use the Maximize Signal Axis radio button(C) to toggle the display of the Events pane and increase the viewable size of the Channel Data pane.
 
 **Normal View & Maximized Signal View**
- ![](https://sleepdata.org/image/znJEze)  
+![](https://sleepdata.org/image/5bP39l) 
 5.	Place your cursor over any channel and use the ↑, ↓ arrow keys to increase/decrease scale.  
 6.	Use Ctrl + arrow keys to scale all channels simultaneously.  
 7.	The Auto button (D) attempts to scale all displayed channels to fit in the Channel Data pane.
@@ -120,7 +120,7 @@ Changes to what channels are displayed and their order is edited in the Ch Selec
 
 
 **Montage with Referential Mode**
-![](https://sleepdata.org/image/3ek8On)
+![](https://sleepdata.org/image/Rn1y5n)
  
 To create a new montage:  
 
