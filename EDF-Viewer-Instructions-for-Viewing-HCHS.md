@@ -85,7 +85,8 @@ o  Using the scroll bar at the bottom of the Channel Data pane.
 
 
 
-**Epoch length chooser**
+**Epoch length chooser**  
+
  ![](https://sleepdata.org/image/EbM6de)
 
 
