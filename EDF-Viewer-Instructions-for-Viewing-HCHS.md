@@ -78,10 +78,8 @@ o  Using the scroll bar at the bottom of the Channel Data pane.
 **Epoch length chooser** 
       ![](https://sleepdata.org/image/EbM6de)
 4.	Use the Maximize Signal Axis radio button(C) to toggle the display of the Events pane and increase the viewable size of the Channel Data pane.
-
 **Normal View & Maximized Signal View**
  ![](https://sleepdata.org/image/znJEze)
-
 5.	Place your cursor over any channel and use the ↑, ↓ arrow keys to increase/decrease scale.
 6.	Use Ctrl + arrow keys to scale all channels simultaneously.
 7.	The Auto button (D) attempts to scale all displayed channels to fit in the Channel Data pane.
