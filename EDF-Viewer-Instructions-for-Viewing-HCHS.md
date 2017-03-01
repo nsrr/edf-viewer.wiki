@@ -56,7 +56,7 @@ The workflow for the EDF Viewer is very flexible. In order to use the EDF Viewer
 The Sleep Portal Viewer currently only opens up Sleep Annotation Format in XML based on the NSRR Canonical Data Dictionary, provided by datasets, specifically, take a look at the SHHS Annotation File Downloads!  
 6.     The upper middle box (Current Time Window Annotations List box) displays all of the annotations that occur during the current time window.  
   
- ![](https://sleepdata.org/image/5eDM3n)  
+ ![](https://sleepdata.org/image/yb6Aml)
 
 When selecting an event from the Sleep Event Display Event List box the event will also be highlighted in the Current Time Window Annotations List box.  When selecting an event from the Current Time Window Annotations List box, the event will be displayed in the Viewer, but the annotation will not correspond with the annotation highlighted in the Sleep Event Display Event list box. 
 
