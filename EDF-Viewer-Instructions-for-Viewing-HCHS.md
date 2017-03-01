@@ -124,7 +124,7 @@ Changes to what channels are displayed and their order is edited in the Ch Selec
 
 
 
-**Referential Mode **
+****Referential Mode ****
  
 ![](https://sleepdata.org/image/8epZWl)
 
@@ -138,15 +138,20 @@ Changes to what channels are displayed and their order is edited in the Ch Selec
 **Montage with Referential Mode**
 ![](https://sleepdata.org/image/3ek8On)
  
-To create a new montage:
-1.	Select each channel to display and click Remove if it is not in the Available Channels pane.
-2.	Once all channels you wish to use are listed as available begin adding them back to Selected Channels in the order you wish to display them from top to bottom.
+To create a new montage:  
+
+1.	Select each channel to display and click Remove if it is not in the Available Channels pane.  
+
+2.	Once all channels you wish to use are listed as available begin adding them back to Selected Channels in the order you wish to display them from top to bottom.  
+
 3.	Once your montage is complete it can be saved or reloaded using the buttons below.
 
 
 **Filter Settings & Sensitivity**
 
-The Filter Settings & Sensitivity menu allows you to further change how the raw data is displayed in the Channels Pane. Each displayed signal can be selected and have its display color, sampling rate, and gain adjusted as well as adding high pass, low pass and notch filters. Any changes made to a signal must be applied before selecting another signal or these changes will be lost. All changes to the Channels Pane will be made after clicking Close.
-**Filter Settings and Sensitivity**
+The Filter Settings & Sensitivity menu allows you to further change how the raw data is displayed in the Channels Pane. Each displayed signal can be selected and have its display color, sampling rate, and gain adjusted as well as adding high pass, low pass and notch filters. Any changes made to a signal must be applied before selecting another signal or these changes will be lost. All changes to the Channels Pane will be made after clicking Close.  
+
+**Filter Settings and Sensitivity**  
+
 ![](https://sleepdata.org/image/dlx9zb)
  
