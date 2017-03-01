@@ -75,11 +75,8 @@ o  Using the scroll bar at the bottom of the Channel Data pane.
 2.	The display (A) on the left side of the signal control buttons shows current signal information when clicked on the Channel Data panel.
 
 3.	The dropdown menu (E) in the upper right can be used to change the timescale displayed. The epoch length chooser is used to select epoch length to show on the signal display window. The default epoch length is 30 seconds. Users are allowed to choose from 5 seconds up to one hour.
-
 **Epoch length chooser** 
- 
-![](https://sleepdata.org/image/EbM6de)
-
+      ![](https://sleepdata.org/image/EbM6de)
 4.	Use the Maximize Signal Axis radio button(C) to toggle the display of the Events pane and increase the viewable size of the Channel Data pane.
 
 **Normal View & Maximized Signal View**
