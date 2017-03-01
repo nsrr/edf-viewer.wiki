@@ -76,18 +76,9 @@ o  Using the scroll bar at the bottom of the Channel Data pane.
 
 3.	The dropdown menu (E) in the upper right can be used to change the timescale displayed. The epoch length chooser is used to select epoch length to show on the signal display window. The default epoch length is 30 seconds. Users are allowed to choose from 5 seconds up to one hour.
 
-
-
-
-
-
-
-
-
-
 **Epoch length chooser**  
 
- ![](https://sleepdata.org/image/EbM6de)
+      ![](https://sleepdata.org/image/EbM6de)
 
 
 
