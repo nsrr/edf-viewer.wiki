@@ -1,5 +1,5 @@
 #### Install from compiled version:
-1. Make sure you have installed the prerequisite [8.5 Matlab Compile Runtime](https://github.com/nsrr/edf-viewer/wiki/Requirements).
+1. Make sure you have installed the prerequisite [9.2 Matlab Compile Runtime](https://github.com/nsrr/edf-viewer/wiki/Requirements).
 2. Download the compiled application from: [https://github.com/nsrr/edf-viewer](https://github.com/nsrr/edf-viewer)
 3. Unzip the file and place `SleepPortalViewer.exe` in the desired folder.
 
